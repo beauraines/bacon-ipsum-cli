@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.2.53](https://github.com/beauraines/bacon-ipsum-cli/compare/v0.2.52...v0.2.53) (2026-12-03)
+
 ## [0.2.52](https://github.com/beauraines/bacon-ipsum-cli/compare/v0.2.51...v0.2.52) (2026-12-03)
 
 ## [0.2.51](https://github.com/beauraines/bacon-ipsum-cli/compare/v0.2.50...v0.2.51) (2026-11-08)
