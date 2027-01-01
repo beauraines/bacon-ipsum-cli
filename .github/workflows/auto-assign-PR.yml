@@ -1,14 +1,17 @@
-name: Auto-assign reviewers for Dependabot PRs
+name: Request Beau as a pull request reviewer
 
 on:
   pull_request_target:
     types: [opened, reopened]
 
+permissions:
+  pull-requests: write
+
 jobs:
-  assign-reviewers:
-    if: github.actor == 'dependabot[bot]' || github.actor == 'dependabot-preview[bot]'
+  request-review:
+    if: github.event.pull_request.user.login != 'beauraines'
     runs-on: ubuntu-latest
     steps:
-      - name: Assign reviewers
+      - name: Request review
         uses: kentaro-m/auto-assign-action@v2.0.0
 
