@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.2.54](https://github.com/beauraines/bacon-ipsum-cli/compare/v0.2.53...v0.2.54) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** bump query-string from 10.0.0 to 10.0.1 ([#76](https://github.com/beauraines/bacon-ipsum-cli/issues/76)) ([cbaca24](https://github.com/beauraines/bacon-ipsum-cli/commit/cbaca2430c1e306118678ad8e16b8c5229c6cea8))
+* **deps:** bump yargs from 18.2.0 to 18.2.1 ([#77](https://github.com/beauraines/bacon-ipsum-cli/issues/77)) ([9aa480b](https://github.com/beauraines/bacon-ipsum-cli/commit/9aa480b3ce593b1aed3312529d56db28744fb5c4))
+
 ## [0.2.53](https://github.com/beauraines/bacon-ipsum-cli/compare/v0.2.52...v0.2.53) (2026-12-03)
 
 ## [0.2.52](https://github.com/beauraines/bacon-ipsum-cli/compare/v0.2.51...v0.2.52) (2026-12-03)
