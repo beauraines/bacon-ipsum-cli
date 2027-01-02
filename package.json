@@ -7,6 +7,10 @@
   "bin": {
     "bacon": "cli.js"
   },
+  "engines": {
+    "node": ">=22.12.0 <23",
+    "npm": ">=10 <11"
+  },
   "scripts": {
     "test": "NODE_OPTIONS=--experimental-vm-modules npx jest --passWithNoTests --silent",
     "lint": "eslint .",
